@@ -19,7 +19,7 @@ I'm a software engineer from **Mumbai, India** who enjoys building reliable back
 - 🔭 Working with **Python, Django, FastAPI, MongoDB, SQL, Redis, Kafka, AWS S3 & Firebase**
 - 🧠 **250+ LeetCode** problems solved across DSA
 - 🏆 Winner, **Genesis Hackathon** (QuestIT) · 🥇 **1st of 400+** in the Dalal Street stock-market simulation
-- 📝 I write articles on [my blog](https://www.blogger.com/blog/posts/3091710204970488534)
+- 📝 I write articles on [my blog](https://www.blogger.com/blog/posts/3091710204970488534) [Medium Page](https://medium.com/@vedangwajge2004)
 - 💬 Ask me about **backend architecture, REST APIs, caching, DSA and SQL**
 - ⚡ Fun fact: I grew a virtual portfolio from **₹10L to ₹33L** in a trading simulation. The millionaire plan is on track 😉
 
