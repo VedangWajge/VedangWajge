@@ -45,7 +45,7 @@ I'm a software engineer from **Mumbai, India** who enjoys building reliable back
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🛒 **[RV Foods](https://rv-foods.onrender.com)** | Live e-commerce catalog used by real customers, with JWT-secured APIs, rate limiting, Cloudinary storage and one-tap WhatsApp ordering with QR payment | React, TypeScript, Zustand, Zod, Node.js, Express, MongoDB |
+| 🛒 **[RV Foods](https://rv-foods.in)** | Live e-commerce catalog used by real customers, with JWT-secured APIs, rate limiting, Cloudinary storage and one-tap WhatsApp ordering with QR payment | React, TypeScript, Zustand, Zod, Node.js, Express, MongoDB |
 | 🏛️ **[Eyojana](https://github.com/VedangWajge/EYojanagov)** | Government-scheme portal backend with JWT + bcrypt auth, RBAC middleware, document uploads and an admin approve/reject workflow | MERN, JWT, Multer, Docker |
 | 🤝 **TrustForge** 🏆 | Decentralized micro-lending dApp with on-chain trust scoring and a DAO governance contract for interest-rate voting. *Winner, Genesis Hackathon* | Solidity, Web3, Smart Contracts |
 
