@@ -1,32 +1,105 @@
 <h1 align="center">Hi 👋, I'm Vedang Wajge</h1>
-<h3 align="center">A passionate fullstack developer from India</h3>
+<h3 align="center">Software Development Engineer · Full Stack · Python, JavaScript & Scalable Systems</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vedangwajge&label=Profile%20views&color=0e75b6&style=flat" alt="vedangwajge" /> </p>
-
-- 📝 I write articles on [https://www.blogger.com/blog/posts/3091710204970488534](https://www.blogger.com/blog/posts/3091710204970488534)
-
-- 💬 Ask me about **Java, Oops and SQL**
-
-- 📫 How to reach me **vedangwajge2004@gmail.com**
-
-- ⚡ Fun fact **I think I am gonna become a millionaire**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/vedang-wajge/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vedangwajge" height="30" width="40" /></a>
-<a href="https://fb.com/vedangwajge.1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="vedangwajge" height="30" width="40" /></a>
-<a href="https://instagram.com/thenameisvedang" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="thenameisvedang" height="30" width="40" /></a>
-<a href="https://www.youtube.com/channel/UCETBEsKwbPlA_43Ed4R5jqw" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="warriorvedang" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/vedangwajge2004" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="vedangwajge" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/vedangwajge" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="vedangwajge" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vedang-wajge/"><img src="https://img.shields.io/badge/LinkedIn-vedang--wajge-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vedangwajge2004@gmail.com"><img src="https://img.shields.io/badge/Email-vedangwajge2004%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.leetcode.com/vedangwajge"><img src="https://img.shields.io/badge/LeetCode-250%2B%20solved-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <img src="https://komarev.com/ghpvc/?username=VedangWajge&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+---
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/https://www.buymeacoffee.com/vedangwajge"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/vedangwajge" /></a></p><br><br>
+### 🧑‍💻 About me
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=vedangwajge&show_icons=true&locale=en&layout=compact" alt="vedangwajge" /></p>
+I'm a software engineer from **Mumbai, India** who enjoys building reliable backend systems and clean, fast web apps. I care about the fundamentals: data structures, algorithms and object-oriented design. I like to ship work that shows up in the numbers.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vedangwajge&" alt="vedangwajge" /></p>
+- 💼 **Junior Software Development Engineer** at **Sciative Solutions** (Jun 2026 – present)
+- 🎓 **B.E. in Information Technology**, VESIT Mumbai, **CGPA 9.09 / 10** (2026)
+- 🔭 Working with **Python, Django, FastAPI, MongoDB, SQL, Redis, Kafka, AWS S3 & Firebase**
+- 🧠 **250+ LeetCode** problems solved across DSA
+- 🏆 Winner, **Genesis Hackathon** (QuestIT) · 🥇 **1st of 400+** in the Dalal Street stock-market simulation
+- 📝 I write articles on [my blog](https://www.blogger.com/blog/posts/3091710204970488534)
+- 💬 Ask me about **backend architecture, REST APIs, caching, DSA and SQL**
+- ⚡ Fun fact: I grew a virtual portfolio from **₹10L to ₹33L** in a trading simulation. The millionaire plan is on track 😉
+
+---
+
+### 💼 Experience
+
+**Junior Software Development Engineer, Sciative Solutions** · *Jun 2026 – Present · Mumbai (On-site)*
+- ⚡ Cut an audit-reporting service's runtime by **72% (25 min → 7 min)** with reusable DB connections, in-memory caching and query optimization over RDS, MongoDB and S3
+- 🔔 Built an **event-driven, real-time notification system** (FCM + Service Workers), extending push delivery from Android to web
+- 📊 Scaled **multi-tenant SaaS reporting** to 90-day views and automated **100%** of seat-allocation sync across Redis and MongoDB
+
+**Backend Development Intern, Mesdo** · *Aug 2025 – Nov 2025 · Remote*
+- REST APIs for the feed and connections modules (Node.js / Express), Socket.IO lifecycle tuning to reduce memory use
+- MongoDB pagination, indexing and field projection; **RBAC** for Super Admin / HR / Analyst roles
+
+**Python/Django Developer Intern, XIRCLS** · *Sep 2024 – Dec 2024 · Mumbai*
+- DRF APIs for client integrations: Meta Lead Ads + AiSensy, Zoho CRM, and Shopify APIs & webhooks
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🛒 **[RV Foods](https://rv-foods.onrender.com)** | Live e-commerce catalog used by real customers, with JWT-secured APIs, rate limiting, Cloudinary storage and one-tap WhatsApp ordering with QR payment | React, TypeScript, Zustand, Zod, Node.js, Express, MongoDB |
+| 🏛️ **[Eyojana](https://github.com/VedangWajge/EYojanagov)** | Government-scheme portal backend with JWT + bcrypt auth, RBAC middleware, document uploads and an admin approve/reject workflow | MERN, JWT, Multer, Docker |
+| 🤝 **TrustForge** 🏆 | Decentralized micro-lending dApp with on-chain trust scoring and a DAO governance contract for interest-rate voting. *Winner, Genesis Hackathon* | Solidity, Web3, Smart Contracts |
+
+---
+
+### 🛠️ Languages & tools
+
+**Languages**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,solidity&theme=dark" alt="Languages" />
+</p>
+
+**Backend & systems**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express,redis,kafka&theme=dark" alt="Backend" />
+</p>
+
+**Frontend**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap&theme=dark" alt="Frontend" />
+</p>
+
+**Databases, cloud & tools**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,aws,firebase,docker,git&theme=dark" alt="Databases and tools" />
+</p>
+
+**Also:** REST API design · Multi-tenant architecture · RBAC · Socket.IO · ClickHouse · Webhooks · Cron jobs · Service Workers
+
+---
+
+### 📈 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VedangWajge&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=VedangWajge&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=VedangWajge&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+</p>
+
+---
+
+### 🌐 Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/vedang-wajge/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+  <a href="https://www.leetcode.com/vedangwajge" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a>
+  <a href="https://www.hackerrank.com/vedangwajge2004" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" /></a>
+  <a href="https://www.youtube.com/channel/UCETBEsKwbPlA_43Ed4R5jqw" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" /></a>
+  <a href="https://instagram.com/thenameisvedang" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
+  <a href="https://fb.com/vedangwajge.1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
+</p>
+
+<p align="left">
+  <a href="https://www.buymeacoffee.com/vedangwajge"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="45" alt="Buy me a coffee" /></a>
+</p>
